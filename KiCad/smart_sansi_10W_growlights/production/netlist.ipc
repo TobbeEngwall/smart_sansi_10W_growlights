@@ -1,0 +1,94 @@
+P  JOB   smart_sansi_10W_growlights                                             
+P  CODE  00                                                                     
+P  UNITS CUST 0                                                                 
+P  arrayDim   N                                                                 
+P  VER   IPC-D-356A                                                             
+P  IMAGE PRIMARY                                                                
+P  NNAMEM0000 Net-(J1(+)1-Pin_1)                                                
+P  NNAMEM0001 Net-(J2(-)1-Pin_1)                                                
+P  NNAMEM0002 Net-(J4(-)1-Pin_1)                                                
+P  NNAMEM0003 unconnected-(U1-3V3_OUT-Pad12)                                    
+P  NNAMEM0004 unconnected-(U1-3V3_OUT-Pad22)                                    
+P  NNAMEM0005 unconnected-(U1-BOOT-Pad21)                                       
+P  NNAMEM0006 unconnected-(U1-D10-Pad11)                                        
+P  NNAMEM0007 unconnected-(U1-D3-Pad4)                                          
+P  NNAMEM0008 unconnected-(U1-D4-Pad5)                                          
+P  NNAMEM0009 unconnected-(U1-D5-Pad6)                                          
+P  NNAMEM000A unconnected-(U1-D6-Pad7)                                          
+P  NNAMEM000B unconnected-(U1-D7-Pad8)                                          
+P  NNAMEM000C unconnected-(U1-D8-Pad9)                                          
+P  NNAMEM000D unconnected-(U1-D9-Pad10)                                         
+P  NNAMEM000E unconnected-(U1-EN-Pad17)                                         
+P  NNAMEM000F unconnected-(U1-GND-Pad18)                                        
+P  NNAMEM000G unconnected-(U1-GND-Pad24)                                        
+P  NNAMEM000H unconnected-(U1-MTCK-Pad20)                                       
+P  NNAMEM000I unconnected-(U1-MTDI-Pad15)                                       
+P  NNAMEM000J unconnected-(U1-MTDO-Pad16)                                       
+P  NNAMEM000K unconnected-(U1-MTMS-Pad19)                                       
+P  NNAMEM000L unconnected-(U1-VBAT-Pad23)                                       
+317M0000            VIA        MD0118PA00X+028642Y-016043X0236Y0000R000 S3      
+327M0000            12V+  -1          A01X+026969Y-016063X1575Y1575R000 S2      
+327M0000            PS1   -1          A02X+028587Y-015587X0630Y0630R180 S1      
+327M0000            PS1   -1          A02X+027587Y-015587X0630Y0630R180 S1      
+327M0000            LED+  -1          A01X+026969Y-032323X1575Y1575R000 S2      
+317M0001            VIA        MD0118PA00X+025000Y-023425X0236Y0000R000 S3      
+317M0001            VIA        MD0118PA00X+028898Y-024291X0236Y0000R000 S3      
+317M0001            VIA        MD0118PA00X+023957Y-031772X0236Y0000R000 S3      
+317M0001            VIA        MD0118PA00X+023327Y-016043X0236Y0000R000 S3      
+327M0001            Q1    -3          A01X+023499Y-032087X0581Y0236R000 S2      
+327M0001            12V-  -1          A01X+025000Y-016063X1575Y1575R000 S2      
+317M0001            R2    -2    D0315PA00X+029417Y-024291X0630Y0000R000 S0      
+327M0001            PS1   -2          A02X+023337Y-015587X0630Y0630R180 S1      
+327M0001            PS1   -2          A02X+024337Y-015577X0630Y0630R180 S1      
+327M0002            Q1    -2          A01X+022761Y-032461X0581Y0236R000 S2      
+327M0002            LED-  -1          A01X+025000Y-032323X1575Y1575R000 S2      
+327M0003            ESP32--12         A02X+029173Y-030055X1083Y0787R000 S1      
+327M0004            ESP32--22         A02X+026443Y-029480X0669Y0000R000 S1      
+327M0005            ESP32--21         A02X+025479Y-029457X0669Y0000R000 S1      
+327M0006            ESP32--11         A02X+029173Y-029055X1083Y0787R000 S1      
+327M0007            ESP32--4          A02X+022809Y-029055X1083Y0787R000 S1      
+327M0008            ESP32--5          A02X+022809Y-028055X1083Y0787R000 S1      
+327M0009            ESP32--6          A02X+022809Y-027055X1083Y0787R000 S1      
+327M000A            ESP32--7          A02X+022809Y-026055X1083Y0787R000 S1      
+327M000B            ESP32--8          A02X+029173Y-026055X1083Y0787R000 S1      
+327M000C            ESP32--9          A02X+029173Y-027055X1083Y0787R000 S1      
+327M000D            ESP32--10         A02X+029173Y-028055X1083Y0787R000 S1      
+327M000E            ESP32--17         A02X+025479Y-031457X0669Y0000R000 S1      
+327M000F            ESP32--18         A02X+026479Y-031457X0669Y0000R000 S1      
+327M000G            ESP32--24         A02X+026279Y-026877X0984Y0433R270 S1      
+327M000H            ESP32--20         A02X+026479Y-030457X0669Y0000R000 S1      
+327M000I            ESP32--15         A02X+025479Y-032457X0669Y0000R000 S1      
+327M000J            ESP32--16         A02X+026479Y-032457X0669Y0000R000 S1      
+327M000K            ESP32--19         A02X+025479Y-030457X0669Y0000R000 S1      
+327M000L            ESP32--23         A02X+025279Y-026877X0984Y0433R270 S1      
+317NET-(D1-A)       VIA        MD0118PA00X+027657Y-023425X0236Y0000R000 S3      
+327NET-(D1-A)       PS1   -3          A02X+028637Y-022987X0630Y0630R180 S1      
+327NET-(D1-A)       PS1   -3          A02X+027637Y-022987X0630Y0630R180 S1      
+327NET-(D1-A)       D1    -2          A01X+028701Y-031024X0984Y0709R270 S2      
+317NET-(D1-K)       VIA        MD0118PA00X+028386Y-031890X0236Y0000R000 S3      
+327NET-(D1-K)       ESP32--14         A02X+029173Y-032055X1083Y0787R000 S1      
+327NET-(D1-K)       D1    -1          A01X+028701Y-032598X0984Y0709R270 S2      
+317NET-(PS1-OUT-)   VIA        MD0118PA00X+027874Y-031063X0236Y0000R000 S3      
+317NET-(PS1-OUT-)   VIA        MD0118PA00X+027126Y-023031X0236Y0000R000 S3      
+327NET-(PS1-OUT-)   ESP32--13         A02X+029173Y-031055X1083Y0787R000 S1      
+327NET-(PS1-OUT-)   SW1   -1          A01X+023524Y-026772X1260Y0748R000 S2      
+327NET-(PS1-OUT-)   SW1   -1          A01X+028445Y-026772X1260Y0748R000 S2      
+327NET-(PS1-OUT-)   SW2   -1          A01X+028445Y-019882X1260Y0748R000 S2      
+327NET-(PS1-OUT-)   SW2   -1          A01X+023524Y-019882X1260Y0748R000 S2      
+327NET-(PS1-OUT-)   PS1   -4          A02X+023337Y-023037X0630Y0630R180 S1      
+327NET-(PS1-OUT-)   PS1   -4          A02X+024337Y-023027X0630Y0630R180 S1      
+327NET-(Q1-G)       Q1    -1          A01X+022761Y-031713X0581Y0236R000 S2      
+317NET-(Q1-G)       R2    -1    D0315PA00X+026417Y-024291X0630Y0000R000 S0      
+317NET-(Q1-G)       R1    -2    D0315PA00X+025559Y-024291X0630Y0000R000 S0      
+317NET-(U1-D0)      VIA        MD0118PA00X+023720Y-029469X0236Y0000R000 S3      
+327NET-(U1-D0)      ESP32--1          A02X+022809Y-032055X1083Y0787R000 S1      
+327NET-(U1-D0)      SW1   -2          A01X+023524Y-028740X1260Y0748R000 S2      
+327NET-(U1-D0)      SW1   -2          A01X+028445Y-028740X1260Y0748R000 S2      
+317NET-(U1-D1)      VIA        MD0118PA00X+023465Y-024291X0236Y0000R000 S3      
+327NET-(U1-D1)      ESP32--2          A02X+022809Y-031055X1083Y0787R000 S1      
+327NET-(U1-D1)      SW2   -2          A01X+028445Y-021850X1260Y0748R000 S2      
+327NET-(U1-D1)      SW2   -2          A01X+023524Y-021850X1260Y0748R000 S2      
+317NET-(U1-D2)      VIA        MD0118PA00X+022809Y-030055X0236Y0000R000 S3      
+327NET-(U1-D2)      ESP32--3          A02X+022809Y-030055X1083Y0787R000 S1      
+317NET-(U1-D2)      R1    -1    D0315PA00X+022559Y-024291X0630Y0000R000 S0      
+999                                                                             

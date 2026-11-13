@@ -1,0 +1,8 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"12V+, 12V-, LED+, LED-",TestPoint_Pad_4.0x4.0mm,4,Conn_01x01,
+D1,D_SMA,1,SS14,
+ESP32-C6,XIAO-ESP32-C6-SMD,1,XIAO-ESP32-C6-SMD,
+PS1,MP1584,1,MP1584_Module,
+Q1,SOT-23,1,AO3400A,
+"R1, R2",R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,2,Resistor,
+"SW1, SW2",SW_PUSH-12mm,2,SW_Push,
