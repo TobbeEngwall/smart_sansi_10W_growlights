@@ -1,20 +1,26 @@
+/*
+ * KeyControl
+ * Copyright (C) 2026 Tobias Engwall
+ * Licensed under the GNU GPL v3 or later.
+ */
 
-#include <Arduino.h>
+
+
 #include <smart_sansi_10W_growlights.h>
 
 
 
+Smart_12V_Light smart_12v_light;
+
+
+
+
 void setup() {
-  digitalWrite(PIN_MOSFET, LOW);
-  pinMode(PIN_MOSFET, OUTPUT);
+  smart_12v_light.Setup();
 }
 
 
 
 void loop() {
-  float range = 10;
-  for (int i = 0; i <= range; i++) {
-    analogWrite(PIN_MOSFET, 255);
-    delay(1000);
-  }
+  smart_12v_light.Update();
 }
